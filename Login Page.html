@@ -1,0 +1,131 @@
+<html>
+
+<head>
+
+<title>HTML Login Form</title>
+
+<style>
+
+body{
+background-image: url('back5.jpg');
+background-size:100% 100%;
+
+
+
+display: flex;
+
+align-item:center;
+
+justify-content:center;
+
+background-color:#f5f5f5;|
+
+}
+
+h2{
+
+text-align:center;
+
+}
+
+form{
+
+background-color:#fff;
+
+padding: 20px;
+
+width: 300px;
+
+border-radius: 10px;
+
+}
+
+label{
+
+display:block;
+
+margin-bottom: 6px;
+}
+
+input{
+
+width:100%;
+
+padding: 8px;
+
+margin-bottom:15px;
+
+box-sizzling: border-box;
+
+}
+
+button{
+
+width:100%;
+
+background-color:#adb5bd;
+
+padding: 10px;
+
+font-size:15px;
+
+border:none;
+}
+a{
+text-decoration:none;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<script>
+
+function data(){
+
+var a=document.getElementById("name").value;
+
+var b=document.getElementById("contact").value;
+
+var c=document.getElementById("pass").value;
+
+var d=document.getElementById("passc").value;
+
+if(a==" "||b==" "||c==" "||d=="")
+
+{
+
+alert("All Fields Are Mandatory");
+return false;
+}
+}
+</script>
+
+<form onsubmit=" return data()" action="java.html">
+<h2> LOG IN</h2>
+
+Username:
+
+<input type="text" id="name" placeholder="Enter your name"><br>
+
+Contact:
+
+<input type="text" id="contact" placeholder="Enter contact number"><br>
+
+Password:
+
+<input type="password" id="pass" placeholder="Enter password"><br>
+
+Confirm Password:
+<input type="password" id="passc" placeholder="Confirm password"><br>
+<p>Not registered?<a href="createaccount.html">Create an account</a></p>
+<button>Log In</button>
+
+</form>
+
+</body>
+
+</html>

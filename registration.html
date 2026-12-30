@@ -1,0 +1,175 @@
+<html>
+<head>
+<style>
+
+ body {
+
+  background-image: url('back5.jpg');
+background-size:100% 100%;
+
+font-family: Arial, sans-serif;
+
+margin:0;
+
+padding: 0;
+
+}
+
+form{
+
+max-width: 500px;
+
+margin:auto;
+
+padding: 16px;
+
+background-color:white;
+
+box-shadow: 0 0 10px rgba(0,0,0,0.1);
+
+}
+
+label{
+
+display:block;
+
+margin-bottom: 8px;
+
+}
+
+input, select{
+
+width: 100%;
+
+padding: 10px;
+
+margin-bottom: 16px;
+
+border: none;
+
+background:#f1f1f1;
+
+}
+
+button{
+
+background-color: #04AA6D;
+
+color: white;
+
+padding: 10px;
+
+margin: 8px 0;
+
+border: none;
+
+cursor: pointer;
+
+width: 100%;
+
+opacity: 0.9;
+
+}
+
+button:hover {
+
+opacity: 1;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<form onsubmit=" return data()" action="java.html">
+
+
+<h1 style="text-align:center;">Register Here!</h1>
+
+<label for="name"><b>Name:</b></label>
+
+<input type="text" name="name" id="name" required>
+
+<label for="email"><b>Email ID: </b></label>
+
+<input type="text" name="email" id="email" required>
+
+<label for="psw"><b>Password:</b></label>
+
+<input type="password" name="psw" id="psw" required>
+
+<label for="phone"><b>Phone Number:</b></label>
+
+<input type="tel" name="phone" id="phone" required>
+
+
+<label for="gender"><b>Gender:</b></label>
+
+<select id="gender" name="gender">
+
+<option value="male">Male</option>
+
+<option value="female">Female</option>
+
+<option value="other">Other</option>
+
+</select>
+
+<label for="dob"><b>Date of Birth: </b></label>
+
+<input type="date" name="dob" id="dob" required>
+
+<label for="skills"><b>Previous Skills:</b></label>
+
+<input type="text" name="skills" id="skills" required>
+
+<label for="age"><b>Applying For:</b></label>
+
+<select id="age" name="age">
+
+<option value="kids">Kid</option>
+
+<option value="adults">Adult</option>
+</select>
+
+<section id="YOUR INTEREST">
+
+<h4>Select Your Interst</h4>
+
+<input type="checkbox" value="HIP-HOP" name="dance form">HIP-HOP
+
+<input type="checkbox" value="SALSA" name="dance form">SALSA
+
+<input type="checkbox" value="BELLY-DANCE" name="dance form">BALLET
+
+<input type="checkbox" value="KATHAK" name="dance form">KATHAK
+
+<input type="checkbox" value="KATHAK" name="dance form">BHARATNATYAM
+
+<input type="checkbox" value="KATHAK" name="dance form">KUCHIPUDI
+
+<input type="checkbox" value="KATHAK" name="dance form">TANGO
+
+<input type="checkbox" value="KATHAK" name="dance form">FLAMENCO
+
+<input type="checkbox" value="KATHAK" name="dance form">SATTRIYA DANCE</p>
+</section>
+
+<label for="pay"><b>Payment:</b></label>
+
+<select id="pay" name="pay">
+
+<option value="online">Online</option>
+
+<option value="cash">Cash</option>
+</select>
+
+
+
+
+<button type="submit">Register</button>
+</form>
+</body>
+</html>
